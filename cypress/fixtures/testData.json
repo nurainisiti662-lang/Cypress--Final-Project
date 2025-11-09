@@ -1,0 +1,13 @@
+{
+    "validUsername": "Admin",
+    "validPassword": "admin123",
+    "invalidUsername": "User123",
+    "invalidPassword": "User",
+    "spaceBeforeUsername": "  Admin",
+    "spaceBeforePassword": "  admin123",
+    "uppercasePassword": "ADMIN123",
+    "spaceAfterPassword": "admin123  ",
+    "username25Char": "Adminadminadminadminadmin",
+    "username3Char": "Adm"
+}
+
